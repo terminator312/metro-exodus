@@ -1,0 +1,303 @@
+.header-cap {
+    width: 100%;
+    border-bottom: 1px solid white;
+    position: fixed;
+    z-index: 1000;
+
+}
+
+.navigation {
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #000000;
+
+}
+
+/* это хедер */
+
+
+.hero a {
+    font-weight: 800;
+    font-size: 1rem;
+}
+
+.hero {
+    display: flex;
+    gap: 40px;
+}
+
+a:hover {
+    color: #f0d50a;
+    transition: 0.50s
+}
+
+.logo {
+    width: 200px;
+    height: 97px;
+}
+
+.navigation_btn {
+    transition: 0.6s;
+    width: 80px;
+    height: 26px;
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid white;
+
+}
+
+/* можно сказать что это бургер */
+
+.navigation_btn a {
+    color: black;
+}
+
+.navigation_btn a:hover {
+    color: white;
+}
+
+.navigation_btn:hover {
+    background-color: black;
+    transform: scale(1.2);
+    box-shadow: 0 10px 20px;
+
+}
+
+/* это анимация для нашего типа бургера и оно становится желтым при навигации */
+
+.metro-images {
+    height: 100vh;
+}
+
+.metro-images img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes metro-down {
+    from {
+        top: 0px;
+    }
+
+    to {
+        bottom: 20px;
+    }
+}
+
+.metro-exodus-amim {
+    width: 400px;
+    height: 157px;
+    position: absolute;
+    top: 120px;
+    left: 550px;
+    animation-name: metro-down;
+    animation-timing-function: linear;
+    animation-duration: 2.50s;
+}
+
+/* анимка для свг формата */
+
+
+
+
+
+
+
+.metro-exodus {
+    width: 100%;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    background-color: rgb(0, 0, 0);
+}
+
+.container-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px
+}
+
+
+.metro-mini-info h1 {
+    text-align: center;
+    color: white;
+    border-bottom: 2px solid white;
+    animation-name: text-anim;
+    animation-timing-function: linear;
+    animation-duration: 1s;
+
+}
+
+.metro-mini-info p {
+    text-align: center;
+    color: white;
+    border-bottom: 2px solid rgb(255, 255, 255);
+    animation-name: text-anim;
+    animation-timing-function: linear;
+    animation-duration: 1.50s;
+}
+/* р становится белым и анимка есть и для h1 тоже самое */
+
+@keyframes text-anim {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY();
+        scale: (1);
+    }
+
+}
+
+.METRO-EXODUS-COLORS {
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.METRO-EXODUS-COLORS button {
+    width: 100px;
+    height: 30px;
+    cursor: pointer;
+    border-radius: 50px;
+    animation-name: text-anim;
+    animation-timing-function: linear;
+    animation-duration: 2s;
+}
+
+
+.METRO-EXODUS-COLORS .yellow {
+    background-color: yellow;
+    border: 2px solid white;
+    transition: 0.6s;
+}
+
+.METRO-EXODUS-COLORS .red {
+    background-color: red;
+    border: 2px solid white;
+    transition: 0.6s;
+}
+
+.METRO-EXODUS-COLORS .white {
+    background-color: white;
+    border: 2px solid red;
+    transition: 0.6s;
+}
+
+.METRO-EXODUS-COLORS .brown {
+    background-color: brown;
+    border: 2px solid white;
+    transition: 0.6s;
+}
+
+.METRO-EXODUS-COLORS .orange {
+    background-color: orange;
+    border: 2px solid white;
+    transition: 0.6s;
+}
+
+
+.METRO-EXODUS-COLORS .yellow:hover {
+    background-color: yellow;
+    border: 2px solid white;
+    transform: scale(1.2);
+
+}
+
+.METRO-EXODUS-COLORS .red:hover {
+    background-color: red;
+    border: 2px solid white;
+    transform: scale(1.2);
+}
+
+.METRO-EXODUS-COLORS .white:hover {
+    background-color: white;
+    border: 2px solid red;
+    transform: scale(1.2);
+}
+
+.METRO-EXODUS-COLORS .brown:hover {
+    background-color: brown;
+    border: 2px solid white;
+    transform: scale(1.2);
+
+}
+
+.METRO-EXODUS-COLORS .orange:hover {
+    background-color: orange;
+    border: 2px solid white;
+    transform: scale(1.2);
+
+}
+ /* меняет цвета для (h1 metro exodus) */ 
+
+
+
+
+
+
+.main-characters {
+    width: 100%;
+    height: 270px;
+    display: flex;
+    justify-content: center;
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+    background-color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.container-images {
+    width: 100%;
+    height: 800px;
+    background-color: black;
+}
+
+
+.footer {
+    width: 100%;
+    height: 100px;
+    border-top: 1px solid white;
+    background-color: black;
+}
+
+
+

@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Nosifer&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: "Nosifer", sans-serif;
+    font-weight: 400;
+}
+
+button {
+    font-family: "Nosifer", sans-serif;
+    font-weight: 400;
+}
+
+html::-webkit-scrollbar {
+    width: 0;
+    /* убрал скролл */
+
+}
+
+
+.main-characters h1 {
+    color: white;
+}
+
+a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+img {
+    width: 100%;
+}
+
+.frames {
+    width: 500px;
+    border-radius: 40px;
+    border: 1px solid white;
+}
