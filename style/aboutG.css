@@ -1,0 +1,61 @@
+.header-cap {
+    width: 100%;
+    border-bottom: 1px solid white;
+    position: fixed;
+    z-index: 1000;
+
+}
+
+.navigation {
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #000000;
+
+}
+
+.hero a {
+    font-weight: 800;
+    font-size: 1rem;
+}
+
+.hero {
+    display: flex;
+    gap: 40px;
+}
+
+a:hover {
+    color: #f0d50a;
+    transition: 0.50s
+}
+
+.logo {
+    width: 200px;
+    height: 97px;
+}
+
+
+.navigation_btn {
+    transition: 0.6s;
+    width: 80px;
+    height: 26px;
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid white;
+
+}
+.navigation_btn a {
+    color: black;
+}
+
+.navigation_btn a:hover {
+    color: white;
+}
+
+.navigation_btn:hover {
+    background-color: black;
+    transform: scale(1.2);
+    box-shadow: 0 10px 20px;
+
+}
